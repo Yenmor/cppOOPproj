@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem *)",
+      "Bash(git -C I:/yenmor-home/日记 status)",
+      "Bash(git -C I:/yenmor-home/日记 pull origin main --rebase)"
+    ]
+  }
+}
