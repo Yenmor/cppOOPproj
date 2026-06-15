@@ -1,5 +1,8 @@
-//
-// Created by 17551 on 2026/6/10.
-//
-
 #include "Item.h"
+
+void Item::printColumns() const {
+    for (const auto& column : columns) {
+        std::cout << std::setw(14) << column;
+    }
+    std::cout << std::endl;
+}

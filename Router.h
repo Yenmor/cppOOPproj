@@ -15,6 +15,6 @@ private:
     void registerRoutes();
 
 public:
-    explicit Router(Table<Student>& t) : db(t) { registerRoutes(); }
+    explicit Router(Table<Student>& t);
     void run();
 };

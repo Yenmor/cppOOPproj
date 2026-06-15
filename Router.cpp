@@ -9,6 +9,8 @@
 #include "DeleteView.h"
 #include "ShowByHeightView.h"
 
+Router::Router(Table<Student>& t) : db(t) { registerRoutes(); }
+
 void Router::registerRoutes() {
     routes.resize(6);
     routes[0] = std::make_unique<mainView>(db);
