@@ -17,8 +17,8 @@ public:
         }
 
         // 桶排序：身高 ∈ [0, 300]，每个桶收同身高的学生
-        constexpr int MAX_HEIGHT = 300;
-        std::vector<std::vector<Student>> buckets(MAX_HEIGHT + 1);
+
+        std::vector<std::vector<Student>> buckets(300 + 1);
         for (std::size_t i = 0; i < database.size(); ++i) {
             const Student& s = database[i];
             buckets[s.height].push_back(s);
@@ -26,7 +26,7 @@ public:
 
         // 升序遍历桶 → 顺序即按身高从矮到高
         database[0].printColumns();
-        for (int h = 0; h <= MAX_HEIGHT; ++h) {
+        for (int h = 0; h <= 300; ++h) {
             for (auto& s : buckets[h]) {
                 s.print();
             }

@@ -56,11 +56,11 @@ public:
     }
 
     /// 按逻辑下标访问，自动跳过已删除项
-    T& operator[](const int index) {
+    T& operator[](const size_t index) {
         return data[physicalIndex(index)];
     }
 
-    const T& operator[](const int index) const {
+    const T& operator[](const size_t index) const {
         return data[physicalIndex(index)];
     }
 
